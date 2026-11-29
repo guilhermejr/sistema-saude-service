@@ -84,6 +84,26 @@ public class MetricaController {
 
     }
 
+    // --- sono_rem_medio_media_movel_8_dias ----------------------------------
+    @GetMapping("/sono_rem_medio_media_movel_8_dias")
+    public ResponseEntity<List<RetornoSonoResponse>> sono_rem_medio_media_movel_8_dias() {
+
+        log.info("Retornando sono_rem_medio_media_movel_8_dias");
+        List<RetornoSonoResponse> retornoSonoResponse = metricaService.sono_rem_medio_media_movel_8_dias();
+        return ResponseEntity.status(HttpStatus.OK).body(retornoSonoResponse);
+
+    }
+
+    // --- ultimas_pressoes ---------------------------------------------------
+    @GetMapping("/ultimas_pressoes")
+    public ResponseEntity<List<RetornoResponse>> ultimas_pressoes() {
+
+        log.info("Retornando ultimas_pressoes");
+        List<RetornoResponse> retornoResponse = metricaService.ultimas_pressoes();
+        return ResponseEntity.status(HttpStatus.OK).body(retornoResponse);
+
+    }
+
     // --- ultimos_pesos ------------------------------------------------------
     @GetMapping("/ultimos_pesos")
     public ResponseEntity<List<RetornoResponse>> ultimos_pesos() {

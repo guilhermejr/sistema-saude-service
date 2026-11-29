@@ -69,6 +69,23 @@ public class MetricaService {
 
     }
 
+    // --- sono_rem_medio_media_movel_8_dias ----------------------------------
+    public List<RetornoSonoResponse> sono_rem_medio_media_movel_8_dias() {
+
+        List<Object[]> dados = metricaRepository.sono_rem_medio_media_movel_8_dias();
+        return processaSemanalUtil.processarSono(dados);
+
+    }
+
+    // --- ultimas_pressoes ---------------------------------------------------
+    // valor = sistólica, valor2 = diastólica.
+    public List<RetornoResponse> ultimas_pressoes() {
+
+        List<Object[]> dados = metricaRepository.ultimas_pressoes();
+        return processaSemanalUtil.processar(dados);
+
+    }
+
     // --- ultimos_pesos ------------------------------------------------------
     public List<RetornoResponse> ultimos_pesos() {
 
