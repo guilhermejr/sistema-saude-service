@@ -114,6 +114,76 @@ public class MetricaController {
 
     }
 
+    // --- saturacao_de_oxigenio_media_movel_8_dias ----------------------
+    @GetMapping("/saturacao_de_oxigenio_media_movel_8_dias")
+    public ResponseEntity<List<RetornoResponse>> saturacao_de_oxigenio_media_movel_8_dias() {
+
+        log.info("Retornando saturacao_de_oxigenio_media_movel_8_dias");
+        List<RetornoResponse> retornoResponse = metricaService.saturacao_de_oxigenio_media_movel_8_dias();
+        return ResponseEntity.status(HttpStatus.OK).body(retornoResponse);
+
+    }
+
+    // --- frequencia_cardiaca_media_media_movel_8_dias ------------------
+    @GetMapping("/frequencia_cardiaca_media_media_movel_8_dias")
+    public ResponseEntity<List<RetornoResponse>> frequencia_cardiaca_media_media_movel_8_dias() {
+
+        log.info("Retornando frequencia_cardiaca_media_media_movel_8_dias");
+        List<RetornoResponse> retornoResponse = metricaService.frequencia_cardiaca_media_media_movel_8_dias();
+        return ResponseEntity.status(HttpStatus.OK).body(retornoResponse);
+
+    }
+
+    // --- frequencia_cardiaca_ao_caminhar_media_movel_8_dias ------------
+    @GetMapping("/frequencia_cardiaca_ao_caminhar_media_movel_8_dias")
+    public ResponseEntity<List<RetornoResponse>> frequencia_cardiaca_ao_caminhar_media_movel_8_dias() {
+
+        log.info("Retornando frequencia_cardiaca_ao_caminhar_media_movel_8_dias");
+        List<RetornoResponse> retornoResponse = metricaService.frequencia_cardiaca_ao_caminhar_media_movel_8_dias();
+        return ResponseEntity.status(HttpStatus.OK).body(retornoResponse);
+
+    }
+
+    // --- sono_essencial_medio_media_movel_8_dias -----------------------
+    @GetMapping("/sono_essencial_medio_media_movel_8_dias")
+    public ResponseEntity<List<RetornoSonoResponse>> sono_essencial_medio_media_movel_8_dias() {
+
+        log.info("Retornando sono_essencial_medio_media_movel_8_dias");
+        List<RetornoSonoResponse> retornoSonoResponse = metricaService.sono_essencial_medio_media_movel_8_dias();
+        return ResponseEntity.status(HttpStatus.OK).body(retornoSonoResponse);
+
+    }
+
+    // --- ultimos_imcs --------------------------------------------------
+    @GetMapping("/ultimos_imcs")
+    public ResponseEntity<List<RetornoResponse>> ultimos_imcs() {
+
+        log.info("Retornando ultimos_imcs");
+        List<RetornoResponse> retornoResponse = metricaService.ultimos_imcs();
+        return ResponseEntity.status(HttpStatus.OK).body(retornoResponse);
+
+    }
+
+    // --- ultimas_massas_magras -----------------------------------------
+    @GetMapping("/ultimas_massas_magras")
+    public ResponseEntity<List<RetornoResponse>> ultimas_massas_magras() {
+
+        log.info("Retornando ultimas_massas_magras");
+        List<RetornoResponse> retornoResponse = metricaService.ultimas_massas_magras();
+        return ResponseEntity.status(HttpStatus.OK).body(retornoResponse);
+
+    }
+
+    // --- ultimas_porcentagens_gordura_corporal -------------------------
+    @GetMapping("/ultimas_porcentagens_gordura_corporal")
+    public ResponseEntity<List<RetornoResponse>> ultimas_porcentagens_gordura_corporal() {
+
+        log.info("Retornando ultimas_porcentagens_gordura_corporal");
+        List<RetornoResponse> retornoResponse = metricaService.ultimas_porcentagens_gordura_corporal();
+        return ResponseEntity.status(HttpStatus.OK).body(retornoResponse);
+
+    }
+
     // --- mais_recente -------------------------------------------------------
     @GetMapping("/mais_recente")
     public ResponseEntity<MetricaResponse> mais_recente() {

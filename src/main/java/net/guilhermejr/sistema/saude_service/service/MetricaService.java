@@ -94,6 +94,62 @@ public class MetricaService {
 
     }
 
+    // --- saturacao_de_oxigenio_media_movel_8_dias ----------------------
+    public List<RetornoResponse> saturacao_de_oxigenio_media_movel_8_dias() {
+
+        List<Object[]> dados = metricaRepository.saturacao_de_oxigenio_media_movel_8_dias();
+        return processaSemanalUtil.processar(dados);
+
+    }
+
+    // --- frequencia_cardiaca_media_media_movel_8_dias ------------------
+    public List<RetornoResponse> frequencia_cardiaca_media_media_movel_8_dias() {
+
+        List<Object[]> dados = metricaRepository.frequencia_cardiaca_media_media_movel_8_dias();
+        return processaSemanalUtil.processar(dados);
+
+    }
+
+    // --- frequencia_cardiaca_ao_caminhar_media_movel_8_dias ------------
+    public List<RetornoResponse> frequencia_cardiaca_ao_caminhar_media_movel_8_dias() {
+
+        List<Object[]> dados = metricaRepository.frequencia_cardiaca_ao_caminhar_media_movel_8_dias();
+        return processaSemanalUtil.processar(dados);
+
+    }
+
+    // --- sono_essencial_medio_media_movel_8_dias -----------------------
+    public List<RetornoSonoResponse> sono_essencial_medio_media_movel_8_dias() {
+
+        List<Object[]> dados = metricaRepository.sono_essencial_medio_media_movel_8_dias();
+        return processaSemanalUtil.processarSono(dados);
+
+    }
+
+    // --- ultimos_imcs --------------------------------------------------
+    public List<RetornoResponse> ultimos_imcs() {
+
+        List<Object[]> dados = metricaRepository.ultimos_imcs();
+        return processaSemanalUtil.processar(dados);
+
+    }
+
+    // --- ultimas_massas_magras -----------------------------------------
+    public List<RetornoResponse> ultimas_massas_magras() {
+
+        List<Object[]> dados = metricaRepository.ultimas_massas_magras();
+        return processaSemanalUtil.processar(dados);
+
+    }
+
+    // --- ultimas_porcentagens_gordura_corporal -------------------------
+    public List<RetornoResponse> ultimas_porcentagens_gordura_corporal() {
+
+        List<Object[]> dados = metricaRepository.ultimas_porcentagens_gordura_corporal();
+        return processaSemanalUtil.processar(dados);
+
+    }
+
     // --- mais_recente -------------------------------------------------------
     public MetricaResponse mais_recente() {
 
